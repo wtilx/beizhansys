@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 北展律所后台管理系统
 
 基于 Vite + Vue 3 + Element Plus 构建的律师事务所后台管理系统。
@@ -127,3 +128,6 @@ Vue 3 的以下语法是完全正确的：
 ## License
 
 MIT
+=======
+# beizhansys
+>>>>>>> main
